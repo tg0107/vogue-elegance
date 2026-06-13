@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VOGUE ELEGANCE | Editorial Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#725b31",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary-container": "#1c1c1a",
+                    "secondary-fixed": "#ffdea9",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-container": "#1b1b1b",
+                    "background": "#f9f9f9",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "surface-container-low": "#f3f3f4",
+                    "secondary-fixed-dim": "#e1c290",
+                    "on-tertiary-fixed-variant": "#474745",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#ffdea9",
+                    "surface": "#f9f9f9",
+                    "on-secondary-fixed-variant": "#59431c",
+                    "on-tertiary-fixed": "#1c1c1a",
+                    "tertiary-fixed": "#e5e2df",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary-fixed": "#271900",
+                    "primary": "#000000",
+                    "primary-fixed": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1a1c1c",
+                    "on-primary-container": "#848484",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-error": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-secondary-container": "#796137",
+                    "on-surface-variant": "#4c4546",
+                    "tertiary-fixed-dim": "#c8c6c3",
+                    "surface-container-highest": "#e2e2e2",
+                    "outline": "#7e7576",
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary-container": "#858481",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#cfc4c5",
+                    "tertiary": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-tablet": "40px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Bodoni Moda"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Bodoni Moda"],
+                    "headline-md": ["Bodoni Moda"],
+                    "display-lg": ["Bodoni Moda"],
+                    "quote": ["Bodoni Moda"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "quote": ["24px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .image-hover-zoom {
+            overflow: hidden;
+        }
+        .image-hover-zoom img {
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s ease;
+        }
+        .image-hover-zoom:hover img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-section {
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .gallery-section.hidden-filter {
+            display: none;
+            opacity: 0;
+        }
+        
+        .is-monochrome img {
+            filter: grayscale(100%) !important;
+        }
+        
+        .is-minimal .caption-to-hide,
+        .is-minimal .divider-to-hide {
+            display: none !important;
+        }
+        
+        .is-minimal section {
+            margin-bottom: 60px !important;
+            padding-top: 40px;
+        }
+
+        .filter-btn.active {
+            color: #000;
+            border-bottom: 2px solid #000;
+        }
+
+        /* Heart Balloon Animation Styles */
+        @keyframes heartFloat {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--drift), -200px) scale(1.5);
+                opacity: 0;
+            }
+        }
+        .heart-balloon {
+            position: fixed;
+            pointer-events: none;
+            z-index: 100;
+            animation: heartFloat linear forwards;
+            color: #1a1c1c; /* Matches primary color */
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden" id="main-body">
+<!-- TopNavBar -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-primary/10 top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<a class="text-headline-md font-headline-md tracking-tighter text-primary" href="index.html">STITCH</a>
+<div class="hidden md:flex items-center gap-10"><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-primary border-b-2 border-primary pb-1" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="profile2.html">PROFILE II</a></div>
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-70 transition-opacity" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<div class="hidden flex-col border-t border-primary/10 bg-surface/95 backdrop-blur-md px-margin-mobile py-6 space-y-4" id="mobile-menu"><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-primary border-b border-primary pb-2 block" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="profile2.html">PROFILE II</a></div>
+</header>
+<script>
+  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+    var m = document.getElementById('mobile-menu');
+    m.classList.toggle('hidden');
+    m.classList.toggle('flex');
+  });
+</script>
+<!-- Filter Toolbar -->
+<div class="sticky top-[89px] z-40 bg-surface/90 backdrop-blur-sm border-b border-primary/5 py-4">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center space-x-8">
+<button class="filter-btn text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all pb-1" onclick="filterGallery('all')">ALL</button>
+<button class="filter-btn text-label-caps font-label-caps hover:text-primary transition-all pb-1 active text-primary" onclick="filterGallery('paris')">PARIS</button>
+<button class="filter-btn text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all pb-1" onclick="filterGallery('monochrome')">MONOCHROME SOUL</button>
+<button class="filter-btn text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all pb-1" onclick="filterGallery('minimal')">THE NEW MINIMAL</button>
+</div>
+<div class="flex items-center space-x-6 border-l border-primary/10 pl-6">
+<button class="flex items-center space-x-2 text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" id="monochrome-toggle" onclick="toggleMonochrome()">
+<span class="material-symbols-outlined text-lg">contrast</span>
+<span class="">MONOCHROME VIEW</span>
+</button>
+<button class="flex items-center space-x-2 text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" id="minimal-toggle" onclick="toggleMinimal()">
+<span class="material-symbols-outlined text-lg">layers_clear</span>
+<span class="">CLEAN MODE</span>
+</button>
+</div>
+</div>
+</div>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<section class="mt-20 mb-40 caption-to-hide">
+<div class="grid grid-cols-12 gap-gutter items-end">
+<div class="col-span-12 md:col-span-7">
+<h1 class="font-display-lg text-display-lg leading-none tracking-tighter mb-8">The Editorial Portrait</h1>
+<p class="font-body-lg text-body-lg max-w-xl text-on-surface-variant">Exploring the intersection of architectural perfection in beauty and contemporary fashion. A curated sequence of visual narratives portrayed graciously by Sanya Burman</p>
+</div>
+<div class="col-span-12 md:col-span-5 flex justify-end">
+<div class="text-right border-l border-primary/20 pl-8 pb-2">
+<span class="font-label-caps text-label-caps block text-primary/40 mb-2">CURATED BY</span>
+<span class="font-headline-md text-headline-md leading-tight">Taarush Burman</span>
+</div>
+</div>
+</div>
+<div class="mt-12 group cursor-pointer mb-12 image-hover-zoom aspect-[21/9]">
+<img alt="Cover Hero" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLN60upPCa8Y7bU9Ymgf_NknmLKeavR15T5WzTcqpqhxo_K2Hj0Ll6zMFMOniEPmGxTpE0A54LYF1C79utTrTX_j-LqO4uXVyin_9uA4vTQyUAzqc00OzW00Jpq7YTEeJZCBGzeS_nI9_Px30y-Uz7hbVg3QJOUbgbsZ5NJ4B5MREhuL_j3kn4JgIg73VH4wG2oNqxoOFM77qCKvh2njSAD4I_qcvH66CguO-VKaez4yD_QY1OyRhC4JtOcTdXFUHpGHC_lGitFXyGBg"/>
+</div>
+<div class="w-full h-px bg-primary mt-12 divider-to-hide"></div>
+</section>
+<!-- Section 1: Midnight in Paris -->
+<section class="gallery-section mb-40 reveal-on-scroll active" id="section-paris" style="display: block;">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-headline-lg text-headline-lg cursor-pointer hover:opacity-70 transition-opacity" onclick="filterGallery('paris')">Mirror, Mirror on the Wall</h2>
+<span class="font-label-caps text-label-caps text-primary/60 caption-to-hide">COLLECTION 01 / 03</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Feature Image -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="image-hover-zoom aspect-[3/4] mb-6">
+<img alt="Midnight in Paris Main" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH_6dFtKKH3ts31kHXN13zfJz-mRX5HS0rWxta9zdwcfbAD7qF1UohXnFwJUoKT2ROWnN81FHef6AzxHfr_VWD5AwaS82R3CyvGeNORGaE6Jkyk3Y_0Uw3Mh5K3EOKUEPhi-3-JAIm1UxsBjY9vnKwr0_58RO0_4o34AkpTzL7h_iKjOKzbEWD5deu8DYk5hpL2gCDB87WGaL3ICLxO1Dv1q1IzlYzPgQTvPqlN6KNiBbFsW7XyJgYQ2IikP4DOgw1fPkc2OxjjF-Gjg"/>
+</div>
+<div class="flex justify-between items-start border-t border-primary/10 pt-4 caption-to-hide">
+<span class="font-label-caps text-label-caps">HOTEL CORRIDORS</span>
+<span class="font-label-caps text-label-caps italic">23:45 PM</span>
+</div>
+</div>
+<!-- Secondary Column -->
+<div class="md:col-span-4 flex flex-col justify-between">
+<div class="group cursor-pointer mb-20">
+<div class="image-hover-zoom aspect-[4/5] mb-6">
+<img alt="Midnight in Paris Detail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnDgAP6_6gts8CF2Co4q7cSUCQyf_UI7-5ajPggt1P_UUOewgOYwPYxAI7_yxDZTGaj7KqArV_iIDenxR0JiziRH_OpEtoa6niGLqK5HQ5xdlQNJ-Kozn-E-OJ7mGVzDrG8c4ROY-1P7PVnxOPn4To8UuIM4NsgohCQEeqACa-JGKwj4RXb8Cm3s62uEA2YEYYL0UZnF2Grbwl8haWVOvg7FJyOM0TPxfL6ywCtImA4WunzTfNen0f4cbpGu48GZXHXL2wBreDVDBy1w"/>
+</div>
+<div class="border-t border-primary/10 pt-4 caption-to-hide">
+<span class="font-label-caps text-label-caps">¿QUIÉN ES LA MÁS HERMOSA DE TODAS?</span>
+</div>
+</div>
+<div class="pl-12 border-l border-primary/20 py-8 caption-to-hide">
+<p class="font-quote text-quote italic text-on-surface-variant leading-relaxed">"Even the photons reflecting off of that mirror truly know that the answer was, is and always will be Sanya Burman."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="w-full h-px bg-primary/10 mb-40 divider-to-hide"></div>
+<!-- Section 2: Monochrome Soul -->
+<section class="gallery-section mb-40 reveal-on-scroll active hidden-filter" id="section-monochrome" style="display: none;">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-headline-lg text-headline-lg cursor-pointer hover:opacity-70 transition-opacity" onclick="filterGallery('monochrome')">Monochrome Soul</h2>
+<span class="font-label-caps text-label-caps text-primary/60 caption-to-hide">COLLECTION 02 / 03</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 group cursor-pointer">
+<div class="image-hover-zoom aspect-[2/3] mb-6">
+<img alt="Monochrome Soul Vertical" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnMzuk-o2BBI6wX_k43RDmNKu5yajNIA9xOBoD6GlXgUI_CiqW5LtH1Fu7xXBvwOuQj00fwGLyqwJfn9veY1fK6PAFUYw3F0RmSPZeaDuUvu-9cTZG_cWy9r5CKsI-aDyZ5V1LBnNGfMBGLzhY7c_0vtqWycUtxMMsKfijWpOFRNTEG3XbY9azEheDiV0A_iTLIV6iu3QnBk8HF-TNxy65uJjHFBMjGd-1Da1INnGrRcjAbCTBmWawW3UaE4g02ONNecV_CWtQK_Q"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4 text-center caption-to-hide">HORIZON LINE</div>
+</div>
+<div class="md:col-span-8 group cursor-pointer md:translate-y-24">
+<div class="image-hover-zoom aspect-[16/9] mb-6">
+<img alt="Monochrome Soul Wide" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYfyT3D4EWA1nUC9QoS99TZ_6By7d6204kLfmsCw4nMVLBjTIwdZeu73At_nQ2XB1RdyVoRnMw7KRkUfP27lOA5-yU2w5AdeiN-JG5qfV6JGVMJP1OKYAPBi3ZmL1WbMi5aRjnMKKUbJsP6ttsJ7IELxuCeYQm0WMdsqbl69PZfU9H8-sfvnq-BfgUdZO8Gy08eBoP-9-DdNTPiv7eqDdQTwumipTzGi-uC5CarPli_DDcRMkc0p269fupfIsM1vIdpB4VY46mp48"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4 text-center caption-to-hide">LAKESIDE REFLECTIONS</div>
+</div>
+</div>
+</section>
+<!-- Section 3: The New Minimal -->
+<section class="gallery-section mb-40 reveal-on-scroll active hidden-filter" id="section-minimal" style="display: none;">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-headline-lg text-headline-lg cursor-pointer hover:opacity-70 transition-opacity" onclick="filterGallery('minimal')">The New Minimal</h2>
+<span class="font-label-caps text-label-caps text-primary/60 caption-to-hide">COLLECTION 03 / 03</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-gutter h-auto md:h-[1000px]">
+<div class="md:col-span-2 md:row-span-2 group cursor-pointer relative overflow-hidden bg-primary min-h-[500px] md:min-h-0">
+<img alt="The New Minimal Feature" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtw71eAKM5XmIGraMO4XCu8o8O4XQB5XYsKdRpz2ZPNu1HvWn0iwp2OGhsj10Yh6VwWnFK0k9VF9Ch5R68l7y6y2a_xgGy9tROllr7-vizT_GDJUWHEM-VVPSP3ulak8lH1suzTmI0OpvN1VKU8Uq71wuPF0mIvB51pt8qwO0VWkCX2TLiIAjHYi6JlsOoxgQXkpWKOn9o8YhupWvukfnUocR4LivC5e2gRbV8ZjUz_zpaCCre50X-F2kdwt-kVZYh8nudtH0uOGc"/>
+<div class="absolute bottom-8 left-8 text-white caption-to-hide">
+<span class="font-label-caps text-label-caps block mb-2">CHAPTER III</span>
+<h3 class="font-headline-md text-headline-md">Hurricane Alley</h3>
+</div>
+</div>
+<div class="md:col-span-2 md:row-span-1 group cursor-pointer overflow-hidden border border-primary/10 p-8 flex flex-col justify-center items-center text-center">
+<div class="max-w-xs">
+<span class="material-symbols-outlined text-4xl mb-6">camera_indoor</span>
+<h4 class="font-headline-md text-headline-md mb-4">Behind the Lens</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 caption-to-hide">An intimate look at the process of creating visual poetry in the heart of the city.</p>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-caps text-label-caps hover:bg-on-surface-variant transition-colors">VIEW ARCHIVE</button>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 group cursor-pointer min-h-[300px] md:min-h-0">
+<div class="image-hover-zoom h-full">
+<img alt="The New Minimal Secondary" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeerO6fgjnxLL4Z8WOkyKEyNvvnFCDmLrRcWXuB3xR05NfOHwG5yqmFB5U70dD3mBTZkkGuLRw1jT3h12dXypxQF30dhiHZ_8zohPcE8Zb75BogavzS2eMW7NQbD04KcOx3oDwbhobAfOhFSsYYpXHPEV_gvvX9Lm-PtPeUNKTZpoG8-CvOxgwGNg6nUiVdJ_6_8NsX5kxhXewi6lqsVakd53i4waRHNoO154pkWTlMpoiPLqdQaYJ0QxRO9Bgm51CTFAon48VV4s"/>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 group cursor-pointer bg-surface-container flex items-end p-8 caption-to-hide">
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-2 block">TECHNICAL NOTE</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Shot on medium format film to preserve the organic grain and tonal transitions of the morning light.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stories & Profiles Section -->
+<section class="gallery-section mb-40 reveal-on-scroll active">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-headline-lg text-headline-lg">Stories &amp; Profiles</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="group cursor-pointer">
+<div class="image-hover-zoom aspect-[3/4] mb-4">
+<img alt="Story Highlight 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDacXrDyAGlRUkTIzpTYMNyn2dWPTVGuLCvo-rRkFfGufj07MhuuIWFgb1KU9622vN1Z_yyp1VRUnsxWpqD3dZC0vve1sT0xLJNB8oZWNuw5WSNpfSilF67ByR-jUz8RKjOwRFlaEGWIeUIsJ_sQktcPSwxydbC3lvW165GIx-6A907mXXCZWGSNYip2RKHRGio-lzfsN0Isz6PMLQsBcyKXTJognm1yVzo_H2LIHShgamXaFWXC9l25M0TMpOiivQmU-C2aq1efg"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4">THE SUBLIME GAZE</div>
+</div>
+<div class="group cursor-pointer">
+<div class="image-hover-zoom aspect-[3/4] mb-4">
+<img alt="Story Highlight 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5JEQm392pN1j3RKM7hhfRSBUbzzEkQNmY0UzolEgsQGkSi6QnTNgWsn7RQnotqzI2jvEDE-DYmY8uuKWW_JXdLmFvl4sx-NBigScyNPRk_qLt9MK0KtGdbCwndHrUe_GBuqupNj4VQeoCDl-JzTVmxyvMzWLloZPWrXn5ZsVU2-LUUPhyQX_P0ezA6mNdu0VG-FnIA6BTQ-82tjYOP74a9-mzSbUytiZRZuEFe6p2hVgcRG2RMZvGhremCQ4N5h2QMWZpuu8yKtqb3A"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4">BRAND ENDORSEMENT AT ITS FINEST</div>
+</div>
+<div class="group cursor-pointer">
+<div class="image-hover-zoom aspect-[3/4] mb-4">
+<img alt="Artist Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdEhwnFdSCW-s4nFrE_6ddGVUioeU_xzcXl3b5bBoTaV64IhS7NvlBQR3GTilyGcrRf-5l8Gu6REFVE7piun1kp5OPV9HM1-LuDPtEZ1CyJblsz_fViJEM2vPFlcLNq9mRqgM5aJm5OxqsT5u1OS5FcsAj5TlM_ncewPMgEZhwJzmB7DTR89dumNy2VS4L9u0hrmzl8U1afu_X_QHXdferW9uAntp4BwT17YAa7pgd6B-fq5rQvBB-mpE59Ahvq9WC9ElY_LKV903T1A"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4">A SMILE TO KILL AND DIE FOR</div>
+</div>
+<div class="group cursor-pointer">
+<div class="image-hover-zoom aspect-[3/4] mb-4">
+<img alt="Gallery Item" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASuxv9jBwtaH798tzswJCcVNc27FdeUnwzplWUSKfMaktQCo9wdyEF13uTKDigANHJjp9cPcHYA3hbrdI33-moEdyRAEZwmfaN6qTQbnxeoe3CYwaniVjt3r3w6grNCVUHsGfA7bANxLwO9BNptTekWtRb70ggBQItqTKvq8sCiARbDshdbMzXpAjbZQ7KcJ2v36baGegK2Swmp1O7aGQRA16_aHw4vBC3Ge9_uijJcACB_REq7KlGkrbZZJMOWs5fWGX_OA9zCCDumA"/>
+</div>
+<div class="font-label-caps text-label-caps border-t border-primary/10 pt-4">THE GOLDEN GIRL</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact -->
+<section class="mb-40 py-40 border-t border-b border-primary reveal-on-scroll active">
+<div class="max-w-3xl mx-auto text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8">The Final Word</h2>
+<p class="font-body-lg text-body-lg mb-12 text-on-surface-variant px-8">A tribute to the effortless grace and timeless elegance of Sanya. This edition is just the beginning of a lifelong series.</p>
+<form class="flex flex-col md:flex-row gap-4 px-8" onsubmit="event.preventDefault();"><div class="w-full flex justify-center"><button class="bg-primary text-on-primary px-12 py-4 font-label-caps text-label-caps hover:tracking-widest transition-all duration-300" id="thank-you-button" onclick="triggerHeartBalloons(this)">THANK YOU FOR GRACING OUR LIVES</button></div></form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface text-primary border-t border-primary full-width">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-20 max-w-container-max mx-auto">
+<div class="text-headline-md font-headline-md text-primary mb-10 md:mb-0">VOGUE ELEGANCE</div>
+<div class="flex flex-wrap justify-center gap-8 mb-10 md:mb-0">
+<a class="text-on-surface-variant hover:text-primary hover:tracking-widest transition-all duration-300 text-label-caps font-label-caps" href="#">Credits</a>
+<a class="text-on-surface-variant hover:text-primary hover:tracking-widest transition-all duration-300 text-label-caps font-label-caps" href="#">Privacy</a>
+</div>
+<div class="text-label-caps font-label-caps opacity-60 text-center md:text-right">
+                © 2026 THE EDITORIAL PORTRAIT. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+<script>
+        // Reveal animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Interactive Filtering Logic
+        function filterGallery(category) {
+            const sections = {
+                'paris': document.getElementById('section-paris'),
+                'monochrome': document.getElementById('section-monochrome'),
+                'minimal': document.getElementById('section-minimal')
+            };
+
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'text-primary');
+                btn.classList.add('text-on-surface-variant');
+                if (btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText === 'ALL')) {
+                    btn.classList.add('active', 'text-primary');
+                    btn.classList.remove('text-on-surface-variant');
+                }
+            });
+
+            Object.keys(sections).forEach(key => {
+                if (category === 'all' || category === key) {
+                    if (sections[key]) {
+                        sections[key].classList.remove('hidden-filter');
+                        sections[key].style.display = 'block';
+                    }
+                } else {
+                    if (sections[key]) {
+                        sections[key].classList.add('hidden-filter');
+                        sections[key].style.display = 'none';
+                    }
+                }
+            });
+            
+            document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+        }
+
+        // Monochrome Toggle
+        function toggleMonochrome() {
+            const body = document.getElementById('main-body');
+            const btn = document.getElementById('monochrome-toggle');
+            body.classList.toggle('is-monochrome');
+            
+            if(body.classList.contains('is-monochrome')) {
+                btn.classList.add('text-primary');
+                btn.querySelector('span:first-child').style.fontVariationSettings = "'FILL' 1";
+            } else {
+                btn.classList.remove('text-primary');
+                btn.querySelector('span:first-child').style.fontVariationSettings = "'FILL' 0";
+            }
+        }
+
+        // New Minimal Toggle
+        function toggleMinimal() {
+            const body = document.getElementById('main-body');
+            const btn = document.getElementById('minimal-toggle');
+            body.classList.toggle('is-minimal');
+            
+            if(body.classList.contains('is-minimal')) {
+                btn.classList.add('text-primary');
+                btn.querySelector('span:first-child').style.fontVariationSettings = "'FILL' 1";
+            } else {
+                btn.classList.remove('text-primary');
+                btn.querySelector('span:first-child').style.fontVariationSettings = "'FILL' 0";
+            }
+        }
+
+        // Heart Balloon Animation Logic
+        function triggerHeartBalloons(button) {
+            const rect = button.getBoundingClientRect();
+            const count = 12; // Number of hearts
+
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart-balloon';
+                    heart.innerHTML = '♥';
+                    
+                    // Position at button
+                    const x = rect.left + (rect.width / 2) + (Math.random() * 40 - 20);
+                    const y = rect.top + (rect.height / 2);
+                    
+                    heart.style.left = `${x}px`;
+                    heart.style.top = `${y}px`;
+                    
+                    // Randomize drift and duration
+                    const drift = Math.random() * 200 - 100;
+                    const duration = 2 + Math.random() * 2;
+                    
+                    heart.style.setProperty('--drift', `${drift}px`);
+                    heart.style.animationDuration = `${duration}s`;
+                    
+                    // Randomize size slightly
+                    heart.style.fontSize = `${16 + Math.random() * 16}px`;
+
+                    document.body.appendChild(heart);
+
+                    // Clean up after animation
+                    heart.addEventListener('animationend', () => {
+                        heart.remove();
+                    });
+                }, i * 100);
+            }
+        }
+    </script>
+</body></html>

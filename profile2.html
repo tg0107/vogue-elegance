@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile | VOGUE ELEGANCE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#725b31",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary-container": "#1c1c1a",
+                        "secondary-fixed": "#ffdea9",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-low": "#f3f3f4",
+                        "secondary-fixed-dim": "#e1c290",
+                        "on-tertiary-fixed-variant": "#474745",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#ffdea9",
+                        "surface": "#f9f9f9",
+                        "on-secondary-fixed-variant": "#59431c",
+                        "on-tertiary-fixed": "#1c1c1a",
+                        "tertiary-fixed": "#e5e2df",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-secondary-fixed": "#271900",
+                        "primary": "#000000",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "surface-dim": "#dadada",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-primary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "on-primary-container": "#848484",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-container": "#796137",
+                        "on-surface-variant": "#4c4546",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "surface-container-highest": "#e2e2e2",
+                        "outline": "#7e7576",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-container": "#858481",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#cfc4c5",
+                        "tertiary": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-tablet": "40px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px",
+                        "unit": "8px",
+                        "container-max": "1440px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Bodoni Moda"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Bodoni Moda"],
+                        "headline-md": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "quote": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "quote": ["24px", {"lineHeight": "36px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        .fade-transition {
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+        }
+        .fade-out {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+    </style>
+</head>
+<body class="font-body-md bg-surface text-on-surface">
+<header class="bg-surface/80 backdrop-blur-md border-b border-primary/10 top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<a class="text-headline-md font-headline-md tracking-tighter text-primary" href="index.html">STITCH</a>
+<div class="hidden md:flex items-center gap-10"><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-primary border-b-2 border-primary pb-1" href="profile2.html">PROFILE II</a></div>
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-70 transition-opacity" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<div class="hidden flex-col border-t border-primary/10 bg-surface/95 backdrop-blur-md px-margin-mobile py-6 space-y-4" id="mobile-menu"><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-primary border-b border-primary pb-2 block" href="profile2.html">PROFILE II</a></div>
+</header>
+<script>
+  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+    var m = document.getElementById('mobile-menu');
+    m.classList.toggle('hidden');
+    m.classList.toggle('flex');
+  });
+</script>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-20">
+<!-- Hero Section: The Portrait & Intro -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-40 items-start">
+<!-- Image Column -->
+<div class="md:col-span-5 relative">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Main profile portrait of the muse" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaWrARAAFvnoC2HCHbNVeSHzo8BV5RKrVarsPZHy0WJkhrgLKCmJHkZJ3Tw3IIbexD_wHpGYS-aJppkOC_9EBKh4sPLdw8B-T39_biKfE33TG62GOCvWSpIxdS_dv67bHWk0xCXdXkv9wYt9IEHmNozf7rP6aPjCFg6vczZ3cB6KUk4eosYmN1p9Q-wp5AaipQFyn8zOLNz0M0OGuMXsoU5g10_-zzipEGzjqnMf6X1MeR1EzT9Cdnw8s71fBxtdHpxdEkARts7jxL2w"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-surface p-8 border border-primary/5 hidden lg:block">
+<p class="text-label-caps font-label-caps text-on-surface-variant mb-2">ESTABLISHED</p>
+<p class="text-headline-md font-headline-md">MMVII</p>
+</div>
+</div>
+<!-- Content Column -->
+<div class="md:col-span-7 flex flex-col justify-center h-full pt-12">
+<h1 class="font-display-lg text-display-lg mb-8 tracking-tighter">The Essentials</h1>
+<div class="space-y-12">
+<div>
+<h2 class="text-label-caps font-label-caps text-primary mb-4">STYLE PHILOSOPHY</h2>
+<p class="text-body-lg font-body-lg max-w-xl leading-relaxed">
+                            "Elegance is not about being noticed, it is about being remembered." Sanya's approach to fashion is architectural—building a wardrobe that is not completely and perpetually outshadowed by the natural, exquisite and immaculate beauty dripping from every inch of her body is perhaps one of the hardest challenges one can face and yet, she faces it with sheer grace and poise</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8 border-t border-primary/10">
+<div>
+<h3 class="text-label-caps font-label-caps text-on-surface-variant mb-3">CURRENT BASE</h3>
+<p class="font-headline-md text-headline-md">Charlotte/Udaipur</p>
+</div>
+<div>
+<h3 class="text-label-caps font-label-caps text-on-surface-variant mb-3">MEDIUM</h3>
+<p class="font-headline-md text-headline-md">Form &amp; Finesse</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Layout: Details & Lists -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-40">
+<!-- Signature Look -->
+<div class="md:col-span-4 border border-primary/10 p-10 flex flex-col justify-between hover:bg-surface-container-low transition-colors duration-500">
+<div>
+<h2 class="text-label-caps font-label-caps mb-12">SIGNATURE LOOK</h2>
+<ul class="space-y-6">
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span>
+<span class="text-body-md font-body-md">Hoop Earrings</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span>
+<span class="text-body-md font-body-md">Tank Top / T-Shirt</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span>
+<span class="text-body-md font-body-md">Booty Shorts / Sweatpants</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span>
+<span class="text-body-md font-body-md">Grey &amp; Pink Running Shoes / Crocs</span>
+</li>
+</ul>
+</div>
+<div class="mt-20">
+<span class="material-symbols-outlined text-4xl" data-icon="checkroom">checkroom</span>
+</div>
+</div>
+<!-- In Her Own Words -->
+<div class="md:col-span-8 bg-primary text-on-primary p-12 md:p-20 relative overflow-hidden group">
+<div class="relative z-10">
+<h2 class="text-label-caps font-label-caps text-on-primary/60 mb-12 uppercase">In The editor's Words</h2>
+<blockquote class="text-quote font-quote leading-relaxed italic mb-12 max-w-2xl">
+                        "She doesn't follow trends, trends follow her. She just follows the feeling of comfort and efortless beauty. She choses to be one of the most humble people ever. She taught me the ability to ignore the noise and focus on the singular, the permanent, and the quiet."
+                    </blockquote>
+<button class="border border-on-primary px-8 py-3 text-label-caps font-label-caps hover:bg-on-primary hover:text-primary transition-all duration-300">
+                        - Taarush Burman                   </button>
+</div>
+<div class="absolute top-0 right-0 w-64 h-64 opacity-10 transform translate-x-20 -translate-y-20">
+<span class="material-symbols-outlined text-[300px]" data-icon="format_quote">format_quote</span>
+</div>
+</div>
+<!-- The Muse's Favorites -->
+<div class="md:col-span-12 mt-12" id="curated-selections-section">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="text-label-caps font-label-caps mb-4">THE MUSE'S FAVORITES</h2>
+<h3 class="font-headline-md text-headline-md">Curated Selections</h3>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-white transition-all active:scale-90" id="prev-btn">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-12 h-12 border border-primary flex items-center justify-center bg-primary text-white hover:bg-on-surface-variant transition-all active:scale-90" id="next-btn">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter" id="selections-container">
+<!-- Item 1 -->
+<div class="group selection-card fade-transition">
+<div class="aspect-[2/3] overflow-hidden mb-6">
+<img alt="Curated Selection 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 selection-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaWrARAAFvnoC2HCHbNVeSHzo8BV5RKrVarsPZHy0WJkhrgLKCmJHkZJ3Tw3IIbexD_wHpGYS-aJppkOC_9EBKh4sPLdw8B-T39_biKfE33TG62GOCvWSpIxdS_dv67bHWk0xCXdXkv9wYt9IEHmNozf7rP6aPjCFg6vczZ3cB6KUk4eosYmN1p9Q-wp5AaipQFyn8zOLNz0M0OGuMXsoU5g10_-zzipEGzjqnMf6X1MeR1EzT9Cdnw8s71fBxtdHpxdEkARts7jxL2w"/>
+</div>
+<p class="text-label-caps font-label-caps mb-2 selection-label">DRESSING THE PART</p>
+<p class="font-headline-md text-headline-md selection-title">Emerald Intent</p>
+</div>
+<!-- Item 2 -->
+<div class="group selection-card fade-transition">
+<div class="aspect-[2/3] overflow-hidden mb-6">
+<img alt="Curated Selection 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 selection-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuS8AREv1MncB9Bl-DU3YGwoG3_i7f4Jxm5ijfOafrGCD2f2n0yrgN7yvZgxBQUzgsa8uAoFIYDD5KYx9L16kOFF9WU7AtsrkBm4RHnf8t6jwRi_PC0GUZLw1as0mQUbL7yzxrVzqeZd7Qmmv5e6dE_j9Li0y-bV5hOQVCzWGX6pz65LJIEwBEAn0GIDbQcrYPIWWCwZ7jPzPCPjb2SLj2nU__rTDHAn0LA0rySMBT2Nm2uzFqh5IFK0WDLSmmrWysZ8_lOBW3-C8evg"/>
+</div>
+<p class="text-label-caps font-label-caps mb-2 selection-label">BETWEEN DESTINATIONS</p>
+<p class="font-headline-md text-headline-md selection-title">Unscripted Beauty</p>
+</div>
+<!-- Item 3 -->
+<div class="group selection-card fade-transition">
+<div class="aspect-[2/3] overflow-hidden mb-6">
+<img alt="Curated Selection 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 selection-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7_aWMwRkZit46oYNh5d_vAZBeyMJcYYpBxu6e8-oryF-IBBap-xfo1YQHZorTwUeZW2V0gnDt_nH24egViTwW-1A17bdNacUTAXUQH1vEUoibx8XkTVLlWfEaK-mzofdP5Q8MoZLDGK5ffGiwa4efp4t3wbL9Q_Lahl7dtmAlQrkZYKCZEJSrbtDGFSzOpQIZoaI-J7I5yGa3lj75-JlRhB1ZzUYBCAHJ_VcJvvkksQU2NBRGx9ytjJWKuBLLkd82mYYiQz37z8tkLQ"/>
+</div>
+<p class="text-label-caps font-label-caps mb-2 selection-label">QUIET MOMENTS</p>
+<p class="font-headline-md text-headline-md selection-title">Where Grace Resides</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-primary/10 py-20 mt-40">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-12">
+<span class="text-headline-md font-headline-md tracking-tighter text-primary">VOGUE ELEGANCE</span>
+<div class="flex gap-8">
+<a class="text-label-caps font-label-caps hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-label-caps font-label-caps hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-label-caps font-label-caps hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<p class="text-label-caps font-label-caps text-on-surface-variant">© 2026 ALL RIGHTS RESERVED</p>
+</div>
+</footer>
+<script>
+    const curationSets = [
+        {
+            items: [
+                {
+                    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBaWrARAAFvnoC2HCHbNVeSHzo8BV5RKrVarsPZHy0WJkhrgLKCmJHkZJ3Tw3IIbexD_wHpGYS-aJppkOC_9EBKh4sPLdw8B-T39_biKfE33TG62GOCvWSpIxdS_dv67bHWk0xCXdXkv9wYt9IEHmNozf7rP6aPjCFg6vczZ3cB6KUk4eosYmN1p9Q-wp5AaipQFyn8zOLNz0M0OGuMXsoU5g10_-zzipEGzjqnMf6X1MeR1EzT9Cdnw8s71fBxtdHpxdEkARts7jxL2w",
+                    label: "DRESSING THE PART",
+                    title: "Emerald Intent"
+                },
+                {
+                    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuAuS8AREv1MncB9Bl-DU3YGwoG3_i7f4Jxm5ijfOafrGCD2f2n0yrgN7yvZgxBQUzgsa8uAoFIYDD5KYx9L16kOFF9WU7AtsrkBm4RHnf8t6jwRi_PC0GUZLw1as0mQUbL7yzxrVzqeZd7Qmmv5e6dE_j9Li0y-bV5hOQVCzWGX6pz65LJIEwBEAn0GIDbQcrYPIWWCwZ7jPzPCPjb2SLj2nU__rTDHAn0LA0rySMBT2Nm2uzFqh5IFK0WDLSmmrWysZ8_lOBW3-C8evg",
+                    label: "BETWEEN DESTINATIONS",
+                    title: "Unscripted Beauty"
+                },
+                {
+                    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuB7_aWMwRkZit46oYNh5d_vAZBeyMJcYYpBxu6e8-oryF-IBBap-xfo1YQHZorTwUeZW2V0gnDt_nH24egViTwW-1A17bdNacUTAXUQH1vEUoibx8XkTVLlWfEaK-mzofdP5Q8MoZLDGK5ffGiwa4efp4t3wbL9Q_Lahl7dtmAlQrkZYKCZEJSrbtDGFSzOpQIZoaI-J7I5yGa3lj75-JlRhB1ZzUYBCAHJ_VcJvvkksQU2NBRGx9ytjJWKuBLLkd82mYYiQz37z8tkLQ",
+                    label: "QUIET MOMENTS",
+                    title: "Where Grace Resides"
+                }
+            ]
+        },
+        {
+            items: [
+                {
+                    img: "images/photo1.jpg",
+                    label: "AN EVENING OUT",
+                    title: "The Green Goddess"
+                },
+                {
+                    img: "images/photo2.jpg",
+                    label: "QUIET MOMENTS",
+                    title: "A Tender Encounter"
+                },
+                {
+                    img: "images/photo3.jpg",
+                    label: "WINTER ESCAPE",
+                    title: "Lakeside Reverie"
+                }
+            ]
+        }
+    ];
+
+    let currentSetIndex = 0;
+    const cards = document.querySelectorAll('.selection-card');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    function updateCuration(newIndex) {
+        // Apply fade out
+        cards.forEach(card => card.classList.add('fade-out'));
+
+        setTimeout(() => {
+            currentSetIndex = newIndex;
+            const setData = curationSets[currentSetIndex];
+
+            cards.forEach((card, i) => {
+                const img = card.querySelector('.selection-img');
+                const label = card.querySelector('.selection-label');
+                const title = card.querySelector('.selection-title');
+
+                if (setData.items[i]) {
+                    img.src = setData.items[i].img;
+                    label.textContent = setData.items[i].label;
+                    title.textContent = setData.items[i].title;
+                }
+                
+                // Trigger reflow for fade in
+                card.classList.remove('fade-out');
+            });
+        }, 500);
+    }
+
+    prevBtn.addEventListener('click', () => {
+        let newIndex = currentSetIndex - 1;
+        if (newIndex < 0) newIndex = curationSets.length - 1;
+        updateCuration(newIndex);
+    });
+
+    nextBtn.addEventListener('click', () => {
+        let newIndex = (currentSetIndex + 1) % curationSets.length;
+        updateCuration(newIndex);
+    });
+</script>
+</body></html>

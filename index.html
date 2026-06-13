@@ -1,0 +1,534 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>VOGUE ELEGANCE | The Muse of Our Generation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#725b31",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary-container": "#1c1c1a",
+                    "secondary-fixed": "#ffdea9",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-container": "#1b1b1b",
+                    "background": "#f9f9f9",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "surface-container-low": "#f3f3f4",
+                    "secondary-fixed-dim": "#e1c290",
+                    "on-tertiary-fixed-variant": "#474745",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#ffdea9",
+                    "surface": "#f9f9f9",
+                    "on-secondary-fixed-variant": "#59431c",
+                    "on-tertiary-fixed": "#1c1c1a",
+                    "tertiary-fixed": "#e5e2df",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary-fixed": "#271900",
+                    "primary": "#000000",
+                    "primary-fixed": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1a1c1c",
+                    "on-primary-container": "#848484",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-error": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-secondary-container": "#796137",
+                    "on-surface-variant": "#4c4546",
+                    "tertiary-fixed-dim": "#c8c6c3",
+                    "surface-container-highest": "#e2e2e2",
+                    "outline": "#7e7576",
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary-container": "#858481",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#cfc4c5",
+                    "tertiary": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-tablet": "40px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Bodoni Moda"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Bodoni Moda"],
+                    "headline-md": ["Bodoni Moda"],
+                    "display-lg": ["Bodoni Moda"],
+                    "quote": ["Bodoni Moda"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "quote": ["24px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}]
+            },
+            "animation": {
+                "fade-in-up": "fadeInUp 1.2s cubic-bezier(0.21, 0.45, 0.32, 0.9) forwards",
+                "reveal": "revealText 1.5s cubic-bezier(0.77, 0, 0.175, 1) forwards"
+            },
+            "keyframes": {
+                "fadeInUp": {
+                    "0%": { opacity: "0", transform: "translateY(20px)" },
+                    "100%": { opacity: "1", transform: "translateY(0)" }
+                },
+                "revealText": {
+                    "0%": { clipPath: "inset(100% 0 0 0)" },
+                    "100%": { clipPath: "inset(0 0 0 0)" }
+                }
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .masthead-stroke {
+            -webkit-text-stroke: 1px black;
+            color: transparent;
+        }
+        .reveal-mask {
+            clip-path: inset(0 0 100% 0);
+            transition: clip-path 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+        .reveal-mask.active {
+            clip-path: inset(0 0 0% 0);
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .image-zoom-hover:hover img {
+            transform: scale(1.05);
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        .draggable-element {
+            cursor: grab;
+            user-select: none;
+            display: inline-block;
+            transition: transform 0.1s ease-out, box-shadow 0.2s ease;
+            position: relative;
+            z-index: 30;
+        }
+        .draggable-element:active {
+            cursor: grabbing;
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Shell -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-primary/10 top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<a class="text-headline-md font-headline-md tracking-tighter text-primary" href="index.html">STITCH</a>
+<div class="hidden md:flex items-center gap-10"><a class="text-label-caps font-label-caps text-primary border-b-2 border-primary pb-1" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary pb-1 transition-colors" href="profile2.html">PROFILE II</a></div>
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-70 transition-opacity" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<div class="hidden flex-col border-t border-primary/10 bg-surface/95 backdrop-blur-md px-margin-mobile py-6 space-y-4" id="mobile-menu"><a class="text-label-caps font-label-caps text-primary border-b border-primary pb-2 block" href="index.html">COVER</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="feature.html">FEATURE</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="gallery.html">GALLERY</a><a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary block py-2 transition-colors" href="profile2.html">PROFILE II</a></div>
+</header>
+<script>
+  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+    var m = document.getElementById('mobile-menu');
+    m.classList.toggle('hidden');
+    m.classList.toggle('flex');
+  });
+</script>
+<main class="pt-24">
+<!-- Hero Magazine Cover Section -->
+<section class="relative min-h-[1024px] flex flex-col items-center justify-center overflow-hidden" id="cover">
+<!-- WebGL Animation Background -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 w-full h-full opacity-40" id="shader-container">
+<script id="fragment-shader" type="x-shader/x-fragment">
+                    precision highp float;
+                    uniform float u_time;
+                    uniform vec2 u_resolution;
+                    uniform vec2 u_mouse;
+                    varying vec2 v_texCoord;
+
+                    void main() {
+                        vec2 uv = v_texCoord;
+                        vec2 mouse = u_mouse / u_resolution;
+                        float n = fract(sin(dot(uv, vec2(12.9898, 78.233))) * 43758.5453);
+                        float motion = sin(uv.x * 3.0 + u_time * 0.2) * cos(uv.y * 2.0 - u_time * 0.3);
+                        float glow = smoothstep(0.4, 0.6, sin(u_time * 0.5 + length(uv - mouse) * 2.0));
+                        vec3 color1 = vec3(0.98, 0.98, 0.96);
+                        vec3 color2 = vec3(0.93, 0.93, 0.91);
+                        vec3 color3 = vec3(1.0, 0.99, 0.95);
+                        vec3 finalColor = mix(color1, color2, motion * 0.5 + 0.5);
+                        finalColor = mix(finalColor, color3, glow * 0.2);
+                        finalColor += n * 0.02;
+                        gl_FragColor = vec4(finalColor, 1.0);
+                    }
+                </script>
+<script id="vertex-shader" type="x-shader/x-vertex">
+                    attribute vec2 a_position;
+                    varying vec2 v_texCoord;
+                    void main() {
+                        v_texCoord = a_position * 0.5 + 0.5;
+                        v_texCoord.y = 1.0 - v_texCoord.y;
+                        gl_Position = vec4(a_position, 0, 1);
+                    }
+                </script>
+<canvas height="1024" id="canvas" width="1280"></canvas>
+</div>
+<!-- Model Image - Cover Hero: IMAGE_19 (Winter Coat) -->
+<div class="relative w-full h-full px-margin-mobile md:px-margin-desktop py-12">
+<div class="relative w-full h-full overflow-hidden group shadow-2xl">
+<img alt="Sanya Burman - Winter Coat Cover" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwx3rYtElv_T-G6yENlaJ9qgarWEWQSwvJQYdvtt6Xo6CqLNY2qUH5sA0NecfavFHt-1GOSxGfkjctL3l-lcnJqKNgsV8GB3MBgEZJ0bUgwbSiShaVdYP5bDOeAHxFbqHD3fZOWr0Rxn-DjADrsTwFJT-G-7L87tkmjlsrmiUrOSILH59r2_BVze2rcxwJVgoB2sLXRYJBjL80G8AaCVbjq4StmvKYFfxVgkS0YSQvBmgAAEZjanyGoR251PzkNVSAoMOnYjnCZ3Q">
+</div>
+</div>
+</div>
+<!-- Masthead Title -->
+<div class="relative z-10 w-full text-center pointer-events-none">
+<h1 class="font-headline-lg text-[11vw] md:text-[18vw] leading-none tracking-tighter uppercase text-white mix-blend-difference animate-reveal">
+                ELEGANCE
+            </h1>
+</div>
+<!-- Editorial Headlines -->
+<div class="relative z-20 w-full max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop mt-auto pb-20">
+<div class="md:col-span-4 flex flex-col justify-end text-white mix-blend-difference animate-fade-in-up [animation-delay:400ms]">
+<span class="font-label-caps text-label-caps mb-2 tracking-widest">FEATURING</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg italic">The most stunningly angelic, angelically beautiful person</h2>
+<p class="font-body-md text-body-md mt-4 max-w-xs opacity-80">A deep dive into the mind blowing breathtaking-ness of the all knowing, always right, ever gorgeous, heaven-sent goddess, and the love of my life, Sanya Burman</p>
+</div>
+<div class="md:col-span-4 md:col-start-9 flex flex-col justify-end text-right text-white mix-blend-difference animate-fade-in-up [animation-delay:600ms]">
+<h2 class="font-headline-md text-headline-md mb-2">A Portrait of Grace</h2>
+<span class="font-label-caps text-label-caps border-t border-white pt-4 inline-block">DEFINING MODERN STYLE (jeff buckley ref)</span>
+</div>
+</div>
+</section>
+<!-- Editorial Grid -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-40" id="gallery">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+<!-- Column 1 -->
+<div class="md:col-span-5 flex flex-col gap-20">
+<!-- Profile Portrait 1: IMAGE_20 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdS3dQmLyvjNsgVk6sM_3ijC00kegCqLW-VJyec3Vi6F4rjCFEVlYtxFtzac_xYi12G2Kv9FDcbo7cbmzQI_LP7O09J2tkiX45PPmPtSZ3CIsn_fb4y9JvYq516XL_rm1BBJpepQoQwTGtFSy5iGW2iqfYzSRVYIXN07zHrS8O4esEzBuhyi4gkum_NpkBT5Y1hyMhwYtuogkKJOtbYg9BRScdYkBDYgNvwy5mAYA1dIAH8CVnXOGFfVrG1CRLfjGFWH6lzlHnINo">
+</div><p class="font-headline-md text-label-caps tracking-widest pt-4 mb-2 uppercase opacity-60">The Muse in Repose</p>
+<h3 class="font-headline-md text-headline-md mb-2">Trends Around the World</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Photo of model Sanya Burman in a leather jacket goes viral. Leather jacket sales have skyrocketed as people attempt to replicate her stunning look without much success</p>
+</div>
+<!-- Profile Portrait 2: IMAGE_35 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4mjWUmEN2LLUfx22ItG1VXovKG8VZiDy2MSyG1jCTtsnqwvICg_XjZCKGt8T4ktl7SPKBgBq-pYMp8xbUgPAALiGTRxPeZUGryQOdsxqBIF-OUP799OzChauWAJB8gkMTace7PhvhrjswjdtukquMecCAztPyn-QulyKkTaC3Tf-cx5YNEQJR1VMOJXqjEjMokTBmCuxJ393NmOKI-dabWDlGS11o2X-aZrJ4kffgia43WfhK5n-TcoVniTx2IXUdbp1wwhgtgbM0aw">
+</div><div class="mt-4 mb-2">
+<span class="font-headline-md text-headline-md uppercase tracking-widest block border-b border-primary pb-2">The Muse Profile</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">The Muse Profile</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Discover more of how the world has been drooling and going crazy over Sanya Burman</p>
+</div>
+</div>
+<!-- Column 2 -->
+<div class="md:col-span-7 flex flex-col gap-20 md:pt-40" id="story">
+<div class="group cursor-pointer flex flex-col md:flex-row gap-8 items-end">
+<!-- Story Portrait 1: IMAGE_34 -->
+<div class="w-full md:w-1/2 aspect-[2/3] overflow-hidden bg-surface-container order-2 md:order-1">
+<div class="w-full h-full bg-surface-container-low"><img alt="Editorial Portrait of Sanya" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvlX9IdCBLAS0fhvRSeA-ZfIPZViPGTFP3INMee_DuYsFZ5H0euQOsiXdtl8wi3vwXONwz3wYnb6YysL8Oxv45yAKgrpit6rx0FC1wdvzCfiC2xXiPzzrz7jy5r-fbskFzwdlkw5Ci63rJOpZ3HfGuZ7V9WRKuurkFqs4YMkqn6MiF9_NYboSN1exdaQfGs7y3KQG5f6bIu7qh0mA69MU-CKDuUOf-YQRSpxocYnaXzv3a5rMp2ECmiHaJ8SCP7qGfPfaU7JTIx8IgeA"><div class="p-4"><p class="text-label-caps font-label-caps text-on-surface-variant mt-4">Editorial Note: In this exclusive feature, we explore the intersection of timeless grace and modern influence. Sanya Burman represents a shift in the editorial landscape, where authenticity meets the high-fashion aesthetic of a new generation.</p></div></div>
+</div>
+<div class="w-full md:w-1/2 mb-10 order-1 md:order-2">
+<div class="draggable-element mb-4" id="draggable-label" style="transition: transform 0.1s ease-out, box-shadow 0.2s; transform: translate(-306px, 849px);">
+<span class="text-label-caps text-on-surface block font-body-md">She makes every stranger around her, lovestruck and bewitched by her looks, her smile, the way she moves, the way she talks, just everything about her</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg mb-6">Major Beauty Shortage</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Sanya Burman causes shortage of beauty in the world as she is too busy having all of it herself</p>
+<!-- Profile Portrait 3: IMAGE_18 -->
+<div class="mb-8 aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnesmHZvMXQzidtuvvRdfwW9cXT-yl35hLfbQdn41ZvLn-GDUyXTZ-0O52s9IK8pEoaUe0-g8Da8JmG2xni6Or6WFF6Fo3p_eE82AdtnWyvsqoBYazs12yyL-8YNhiYNw2L1GSLWohDp6MvT8NQUv4n2uSdnAH_gtuknMco-5hRokKUWWy7YnYeTxpThQxYZBZ1CvDC8P0Eh-t4LERldYtqomcHhaNUlUYh4hWYhOXBEL1EP6tOduc2dYRgpOFXiKmE3FRBdgEkdE">
+</div>
+<a href="feature.html" class="bg-primary text-white font-label-caps text-label-caps px-8 py-4 transition-transform hover:scale-105 active:scale-95 inline-block">READ THE FEATURE</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="bg-primary text-on-primary py-40">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<div class="w-1 px-1 h-20 bg-white/30 mx-auto mb-12"></div>
+<blockquote class="font-quote text-[32px] md:text-[48px] leading-tight max-w-4xl mx-auto italic mb-12">
+                "She is the most effortlessly beautiful person this earth has ever seen and will ever see."
+            </blockquote>
+<cite class="font-label-caps text-label-caps tracking-[0.3em] uppercase opacity-60">— THE EDITORIAL BOARD</cite>
+</div>
+</section>
+<!-- Latest Stories Section -->
+<section class="py-40" id="stories">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-baseline border-b border-primary pb-8 mb-20">
+<h2 class="font-headline-lg text-headline-lg">Latest Stories</h2>
+<a class="font-label-caps text-label-caps hover:tracking-widest transition-all" href="gallery.html">VIEW ARCHIVES</a>
+</div>
+<!-- Stories Thumbnails: Editorial Thumbnails IMAGE_10, IMAGE_16, IMAGE_33 -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+<div class="group overflow-hidden bg-surface-container aspect-square relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATfMFRYmcEjJGSDLJBQ5G4_qjAH6RmIoEyMUyzbGG2sSqm_bT29dlkUecaOWsm5WxO3gPpCE7woxl0708nfyXqNIqgOWGGfbyMw7e-xovYMkk9hYXHOScCO0YiT49IVUBlpxfkN5YRRoJRA4J01HzGT-5NkhD4TBghAqu3VYYJIkeYalRcTsipaKrg3yiRrhoWfzFMiJP59kBlA6yhKs74v-r7f9L0c2hmJBw7j2IPl79QxYX2ZCtuon_CR62QrmMmvpbR5pecLIc">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-label-caps">MIDNIGHT IN PARIS</span>
+</div>
+</div>
+<div class="group overflow-hidden bg-surface-container aspect-square relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeuoNSdW3Ei-RJj7SF78VA58hK6mxfeXYWrEKYDuKbvwf8dcGNhlPGGypDFeZDYHKr7mO0m6EW5iUOraZ8mQ5WWsC_MJHYYBCDEuzwWeS7_mgD6TPajud0g4SdpRSR_7cn8fFQQZ3fTVGyKOeVU6vuzmAvcU6lUtgK0Sq9wpbEm76OC9xY3qtk0MUFIug27yPdguusNRReAjf_Wxg7_VLte4H3al_bT9dtClO8Ws5imR4EyrC9dfz7k-6JoTQSJaWbaXMrX2633zGnOg">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-label-caps">THE NEW MINIMAL</span>
+</div>
+</div>
+<div class="group overflow-hidden bg-surface-container aspect-square relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYfyT3D4EWA1nUC9QoS99TZ_6By7d6204kLfmsCw4nMVLBjTIwdZeu73At_nQ2XB1RdyVoRnMw7KRkUfP27lOA5-yU2w5AdeiN-JG5qfV6JGVMJP1OKYAPBi3ZmL1WbMi5aRjnMKKUbJsP6ttsJ7IELxuCeYQm0WMdsqbl69PZfU9H8-sfvnq-BfgUdZO8Gy08eBoP-9-DdNTPiv7eqDdQTwumipTzGi-uC5CarPli_DDcRMkc0p269fupfIsM1vIdpB4VY46mp48">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-label-caps">MONOCHROME SOUL</span>
+</div>
+</div>
+</div>
+<!-- Stories List -->
+<div class="space-y-0">
+<div class="group flex flex-col md:flex-row justify-between items-center py-12 border-b border-outline-variant hover:bg-surface-container transition-colors px-4 cursor-pointer">
+<div class="flex items-center gap-6">
+<img class="w-12 h-12 object-cover rounded-full grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATfMFRYmcEjJGSDLJBQ5G4_qjAH6RmIoEyMUyzbGG2sSqm_bT29dlkUecaOWsm5WxO3gPpCE7woxl0708nfyXqNIqgOWGGfbyMw7e-xovYMkk9hYXHOScCO0YiT49IVUBlpxfkN5YRRoJRA4J01HzGT-5NkhD4TBghAqu3VYYJIkeYalRcTsipaKrg3yiRrhoWfzFMiJP59kBlA6yhKs74v-r7f9L0c2hmJBw7j2IPl79QxYX2ZCtuon_CR62QrmMmvpbR5pecLIc">
+<span class="font-label-caps text-label-caps text-on-surface-variant">01 / JANUARY</span>
+</div>
+<h4 class="font-headline-md text-headline-md group-hover:italic transition-all">Summer Beauty</h4>
+<span class="hidden md:block font-body-md text-on-surface-variant italic">Photography by Taarush Burman</span>
+
+</div>
+<div class="group flex flex-col md:flex-row justify-between items-center py-12 border-b border-outline-variant hover:bg-surface-container transition-colors px-4 cursor-pointer">
+<div class="flex items-center gap-6">
+<img class="w-12 h-12 object-cover rounded-full grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYwrLPNM4PyZ2jxOFTUlEb5fEWzKNV44tmekcE_WJKjZzjhKxMbI4_EftlHGxjz5a5ydTS0JLcGr0Swf4wBRR80hkcXvCnQxTs3OsIN2dalbh7R_8h2HgVNHe0Yj3athMRh-w3kCZI7oWRIeahkJxZmVmX55FH5TYCldnLegEJ8tWmTji7ruVcL8P-Fs2L2xABfrjeYFWkY88vcDQBdwBaKimdg6qajtxa-1iQIyvqCWuy1Vj1C5-lcqXupCzZViVpyB7dCiqrITU">
+<span class="font-label-caps text-label-caps text-on-surface-variant">02 / FEBRUARY</span>
+</div>
+<h4 class="font-headline-md text-headline-md group-hover:italic transition-all">Sleeping Beauty</h4>
+<span class="hidden md:block font-body-md text-on-surface-variant italic">Styled by Sanya Burman</span>
+
+</div>
+<div class="group flex flex-col md:flex-row justify-between items-center py-12 border-b border-outline-variant hover:bg-surface-container transition-colors px-4 cursor-pointer">
+<div class="flex items-center gap-6">
+<img class="w-12 h-12 object-cover rounded-full grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYfyT3D4EWA1nUC9QoS99TZ_6By7d6204kLfmsCw4nMVLBjTIwdZeu73At_nQ2XB1RdyVoRnMw7KRkUfP27lOA5-yU2w5AdeiN-JG5qfV6JGVMJP1OKYAPBi3ZmL1WbMi5aRjnMKKUbJsP6ttsJ7IELxuCeYQm0WMdsqbl69PZfU9H8-sfvnq-BfgUdZO8Gy08eBoP-9-DdNTPiv7eqDdQTwumipTzGi-uC5CarPli_DDcRMkc0p269fupfIsM1vIdpB4VY46mp48">
+<span class="font-label-caps text-label-caps text-on-surface-variant">03 / MARCH</span>
+</div>
+<h4 class="font-headline-md text-headline-md group-hover:italic transition-all">Goddess at Work</h4>
+<span class="hidden md:block font-body-md text-on-surface-variant italic">Essay by Taarush Burman</span>
+
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface border-t border-primary">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-20 max-w-container-max mx-auto">
+<div class="mb-10 md:mb-0">
+<div class="text-headline-md font-headline-md text-primary">VOGUE ELEGANCE</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-4">© 2026 THE EDITORIAL PORTRAIT. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-10">
+
+
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary hover:tracking-widest transition-all duration-300" href="#">Credits</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary hover:tracking-widest transition-all duration-300" href="#">Privacy</a>
+</div>
+<div class="mt-10 md:mt-0 flex gap-6">
+<button class="w-10 h-10 border border-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">share</span>
+</button>
+<button class="w-10 h-10 border border-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+</button>
+</div>
+</div>
+</footer>
+<script>
+    // WebGL Implementation
+    const canvas = document.getElementById('canvas');
+    const gl = canvas.getContext('webgl');
+
+    if (gl) {
+        const vsSource = document.getElementById('vertex-shader').text;
+        const fsSource = document.getElementById('fragment-shader').text;
+
+        function createShader(gl, type, source) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader, source);
+            gl.compileShader(shader);
+            return shader;
+        }
+
+        const vs = createShader(gl, gl.VERTEX_SHADER, vsSource);
+        const fs = createShader(gl, gl.FRAGMENT_SHADER, fsSource);
+
+        const program = gl.createProgram();
+        gl.attachShader(program, vs);
+        gl.attachShader(program, fs);
+        gl.linkProgram(program);
+        gl.useProgram(program);
+
+        const positionBuffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
+
+        const positionLocation = gl.getAttribLocation(program, "a_position");
+        gl.enableVertexAttribArray(positionLocation);
+        gl.vertexAttribPointer(positionLocation, 2, gl.FLOAT, false, 0, 0);
+
+        const timeLocation = gl.getUniformLocation(program, "u_time");
+        const resolutionLocation = gl.getUniformLocation(program, "u_resolution");
+        const mouseLocation = gl.getUniformLocation(program, "u_mouse");
+
+        let mouseX = 0, mouseY = 0;
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        function render(time) {
+            gl.viewport(0, 0, canvas.width, canvas.height);
+            gl.uniform1f(timeLocation, time * 0.001);
+            gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
+            gl.uniform2f(mouseLocation, mouseX, mouseY);
+            gl.drawArrays(gl.TRIANGLES, 0, 6);
+            requestAnimationFrame(render);
+        }
+
+        function resize() {
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+        requestAnimationFrame(render);
+    }
+
+    // Intersection Observer for scroll animations
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal-mask, .fade-up').forEach(el => {
+        observer.observe(el);
+    });
+
+    // Trigger animations on load
+    window.addEventListener('DOMContentLoaded', () => {
+        setTimeout(() => {
+            document.querySelectorAll('.fade-up').forEach(el => el.classList.add('active'));
+        }, 300);
+    });
+
+    // Scroll nav handled by sticky header
+
+    // Draggable Implementation
+    (function initDraggable() {
+        const el = document.getElementById('draggable-label');
+        if (!el) return;
+
+        let isDragging = false;
+        let startX, startY;
+        let currentX = 0;
+        let currentY = 0;
+
+        const onStart = (e) => {
+            isDragging = true;
+            const clientX = e.type.includes('touch') ? e.touches[0].clientX : e.clientX;
+            const clientY = e.type.includes('touch') ? e.touches[0].clientY : e.clientY;
+            
+            startX = clientX - currentX;
+            startY = clientY - currentY;
+            
+            // Disable transitions during drag for immediate feedback
+            el.style.transition = 'none';
+        };
+
+        const onMove = (e) => {
+            if (!isDragging) return;
+            
+            e.preventDefault();
+            const clientX = e.type.includes('touch') ? e.touches[0].clientX : e.clientX;
+            const clientY = e.type.includes('touch') ? e.touches[0].clientY : e.clientY;
+
+            currentX = clientX - startX;
+            currentY = clientY - startY;
+
+            el.style.transform = `translate(${currentX}px, ${currentY}px) scale(1.05)`;
+        };
+
+        const onEnd = () => {
+            if (!isDragging) return;
+            isDragging = false;
+            // Restore transition after drop
+            el.style.transition = 'transform 0.1s ease-out, box-shadow 0.2s ease';
+            el.style.transform = `translate(${currentX}px, ${currentY}px)`;
+        };
+
+        // Mouse Events
+        el.addEventListener('mousedown', onStart);
+        window.addEventListener('mousemove', onMove);
+        window.addEventListener('mouseup', onEnd);
+
+        // Touch Events
+        el.addEventListener('touchstart', onStart, { passive: false });
+        window.addEventListener('touchmove', onMove, { passive: false });
+        window.addEventListener('touchend', onEnd);
+    })();
+</script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
